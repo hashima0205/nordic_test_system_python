@@ -1,0 +1,10 @@
+[deps]
+IfElse = "615f187c-cbe4-4ef1-ba3b-2fcf58d6d173"
+ModelingToolkit = "961ee093-0014-501f-94e3-6117800e7a78"
+ModelingToolkitStandardLibrary = "16a59e39-deab-5bd0-87e4-056b12336739"
+NetworkDynamics = "22e9dc34-2a0d-11e9-0de0-8588d035468b"
+OrdinaryDiffEq = "1dea7af3-3e70-54e6-95c3-0bf5283fa5ed"
+PowerDynamics = "cc46b21f-1b17-51c2-b642-af74c3d3a8be"
+
+[compat]
+julia = "1.11"

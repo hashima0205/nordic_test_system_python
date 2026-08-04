@@ -10,7 +10,7 @@ fault is applied at 2.0 s and cleared at 2.1 s by tripping line 4032--4044.
 | Case | LTC representation | Dynamic model | Python entry point |
 | --- | --- | --- | --- |
 | Continuous LTC | Tap ratio is a continuous dynamic state with a 30 s time constant | Limited-OEL model with AVR, OEL, and PSS | `run_continuous_ltc.py` |
-| Discrete LTC | Tap positions change in discrete steps using a callback, deadband, and delay | Luis custom AVR, governor, and hydro-turbine blocks | `run_discrete_ltc.py` |
+| Discrete LTC | Tap positions change in discrete steps using a callback, deadband, and delay |  AVR, governor, and hydro-turbine blocks | `run_discrete_ltc.py` |
 
 The continuous model produces six PES-TR19-style figures and a CSV file with
 the internal AVR/OEL/PSS signals of generator g14. The discrete model produces
